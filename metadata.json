@@ -1,0 +1,6 @@
+{
+  "name": "SUKUT SIGNALI",
+  "description": "Psixologik yordamga ehtiyojni erta anglash, maxfiy murojaat yo'llarini ko'rsatish va individual ko'makka yo'naltirish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
